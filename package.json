@@ -1,0 +1,9 @@
+{
+ "name":"stickman-animation-toolkit",
+ "version":"0.1.0",
+ "private":true,
+ "type":"module",
+ "description":"Dependency-free 2D stick figure rigging, IK, motion sampling and export.",
+ "exports":"./src/index.js",
+ "scripts":{"test":"node --test","demo":"node examples/export.mjs","build":"node tools/build-demo.mjs"}
+}
