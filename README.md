@@ -3,7 +3,11 @@
 **v0.1.0.** A new, original dependency-free toolkit for procedural 2D articulated stick figures. Inspired by the requirements of the earlier Codex stickman animation exercise; its original Blender files and generation scripts were unavailable, so this is not a reconstruction of that project's source. No named TEEN YAAR characters, story assets, third-party media or original demo files are included. AI-assisted development; no claim of third-party adoption.
 
 ## Try it
-Open `demo.html` in an up-to-date browser. No server or account needed. Choose idle, in-place walk, or punch; scrub the time slider, change the color, play at different speeds, and export a single SVG pose or the full sampled clip as JSON.
+[Try the live Motion Lab](https://adigoat2005-tech.github.io/stickman-animation-toolkit/demo.html), or open `demo.html` in an up-to-date browser. No server or account needed. Choose idle, in-place walk, or punch; scrub the time slider, change the color, play at different speeds, and export a single SVG pose or the full sampled clip as JSON.
+
+## Contribute
+
+Follow the [five-minute browser test and contributor guide](CONTRIBUTING.md) to provide reproducible feedback or submit improvements.
 
 ## Develop
 Requires Node.js 20+ (tested with Node 24.24.0). No install step or runtime dependencies.
@@ -44,6 +48,6 @@ Open the result in Blender and use the timeline. Ten animated editable mesh obje
 - Keyframe animation and smooth interpolation; three simple procedural presets.
 - The punch keeps both feet planted. The walk is in-place, not root locomotion or physical foot planting.
 - No physics-driven collisions, ragdoll, contact between actors, advanced choreography, automatic lip sync or professional render pipeline yet.
-- Tests cover IK reach/mirroring, validation, pose blending, clip sampling, immutable inputs, hundreds of sampled poses, planted punch feet, SVG/JSON exports, and generated demo control logic. Blender export reopened and animated objects checked. Visual browser/physical-device playtest remains pending: the environment's Chromium binary was unavailable.
+- Tests cover IK reach/mirroring, validation, pose blending, clip sampling, immutable inputs, hundreds of sampled poses, planted punch feet, SVG/JSON exports, and generated demo control logic. Blender export reopened and animated objects checked. The deployed desktop Chrome demo was checked for motion rendering, playback, scrubbing, color, reset and both exports; the downloaded SVG parsed and the JSON contained 31 samples at 30 FPS with 11 joints. Physical mobile-device testing remains pending.
 - Source review: no dependencies, network calls, credentials or third-party assets; local JSON importer validates schema, frame count, coordinates and radius. Do not mistake the checks for a complete security audit.
 - Licensed under the MIT license. See [LICENSE](LICENSE). The earlier animation demo and separate creative assets are not part of this release.
